@@ -399,7 +399,7 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
     const jobs = [];
     els.forEach((el, k) => {
       const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-      let n; while ((n = tw.nextNode())) if (n.nodeValue.trim()) jobs.push({n, t: n.nodeValue, start: k * 70, dur: 380 + n.nodeValue.length * 9});
+      let n; while ((n = tw.nextNode())) if (n.nodeValue.trim()) jobs.push({n, t: n.nodeValue, start: k * 50, dur: 270 + n.nodeValue.length * 6.5});
     });
     const rnd = t => [...t].map(c => c === " " || c === "↗" ? c : CH[(Math.random() * CH.length) | 0]).join("");
     jobs.forEach(j => { j.n.nodeValue = rnd(j.t); });
